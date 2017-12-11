@@ -11,7 +11,7 @@ Il rilevamento delle informazioni energetiche è effettuato utilizzando una seri
 
 L'interfacciamento dei misuratori al RaspberryPI che funge da controllore avviene attraverso protocollo seriale Modbus RTU su supporto fisico RS-485.
 
-Informazioni di dettaglio sul protocollo e sul cablaggio dei misuratori sono disponibili alla pagina dedicata
+Informazioni di dettaglio sul protocollo e sul cablaggio dei misuratori sono disponibili alla [pagina dedicata](https://github.com/fablabromagna-org/Conta-Spara/wiki/Misuratori-SDM-230)
 
 
 # Dashboard e controllo
