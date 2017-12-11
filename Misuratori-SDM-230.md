@@ -4,6 +4,8 @@ In particolare risulta utile, oltre al manuale utente per il setup iniziale, il 
 
 ## Cablaggio e connessione Moduli-PC
 
+![modbus-rs485](https://github.com/fablabromagna-org/Conta-Spara/blob/master/docs/images/modbus_rs485.png)
+
 
 ## Indirizzi Modbus
 
