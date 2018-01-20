@@ -7,6 +7,8 @@ In particolare risulta utile, oltre al manuale utente per il setup iniziale, il 
 ![modbus-rs485](https://github.com/fablabromagna-org/Conta-Spara/blob/master/docs/images/modbus_rs485.png)
 
 
+![Cablaggio NodeMCU](https://github.com/fablabromagna-org/Conta-Spara/blob/master/docs/images/SDM230Sketch_bb.png)
+
 ## Indirizzi Modbus
 
 **SDM230-Modbus Input Register Parameter**
